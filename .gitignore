@@ -1,0 +1,27 @@
+# Local Maven cache and application logs
+backend/.m2-payflow-isolated/
+*.log
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+backend/target/
+backend/.m2/
+*.class
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.npm-cache/
+frontend/*.tsbuildinfo
+npm-debug.log*
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
